@@ -10,19 +10,45 @@ jobs:
   lint-and-test:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
+
     - name: Set up Node.js
-      uses: actions/setup-node@v3
+      uses: actions/setup-node@v4
       with:
         node-version: '20'
+        cache: 'pnpm'
+
     - name: Install pnpm
       run: npm install -g pnpm
-    - name: Install dependencies
-      run: pnpm install
-    - name: Lint and type-check
+
+    - name: Install frontend dependencies
+      run: pnpm install --frozen-lockfile
+
+    - name: Frontend lint
+      run: pnpm --filter=@supplysense/web lint
+
+    - name: Frontend type-check
+      run: pnpm --filter=@supplysense/web exec tsc --noEmit --project tsconfig.json
+
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+
+    - name: Install Python test dependencies
       run: |
-        pnpm lint
-        pnpm type-check
+        python -m pip install --upgrade pip
+        python -m pip install -r requirements.txt
+        python -m pip install pytest pytest-asyncio pytest-cov
+
+    - name: Run repository tests
+      env:
+        PYTHONPATH: ${{ github.workspace }}
+      run: |
+        pytest tests/ \
+          --cov=backend \
+          --cov-report=term-missing \
+          -q
 
   build-and-push:
     needs: lint-and-test

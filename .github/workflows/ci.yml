@@ -53,9 +53,6 @@ jobs:
       - name: TypeScript type check
         run: pnpm --filter=@supplysense/web exec tsc --noEmit --project tsconfig.json
 
-      - name: Check shared package types
-        run: pnpm --filter=@supplysense/shared exec tsc --noEmit
-
       - name: Prettier format check
         run: pnpm prettier --check "**/*.{ts,tsx,js,jsx,json,css,md}" --ignore-path .prettierignore
 
@@ -107,31 +104,31 @@ jobs:
         with:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: "pip"
-          cache-dependency-path: apps/api/requirements.txt
+          cache-dependency-path: backend/requirements.txt
 
       - name: Install uv
         run: pip install uv
 
       - name: Install API dependencies
-        run: uv pip install --system -r apps/api/requirements.txt
+        run: uv pip install --system -r backend/requirements.txt
 
       - name: Install test dependencies
         run: uv pip install --system pytest pytest-asyncio pytest-cov httpx ruff mypy
 
       - name: Run Ruff linter
-        run: ruff check apps/api/ packages/
+        run: ruff check backend/ ml/
 
       - name: Run Ruff formatter check
-        run: ruff format --check apps/api/ packages/
+        run: ruff format --check backend/ ml/
 
       - name: Run MyPy type checker
-        run: mypy apps/api/ --ignore-missing-imports --strict
+        run: mypy backend/ --ignore-missing-imports --strict
         continue-on-error: true  # non-blocking for now
 
       - name: Run API tests
         run: |
-          pytest apps/api/tests/ \
-            --cov=apps/api \
+          pytest tests/ \
+            --cov=backend \
             --cov-report=xml \
             --cov-report=term-missing \
             --asyncio-mode=auto \
@@ -164,22 +161,25 @@ jobs:
         with:
           python-version: ${{ env.PYTHON_VERSION }}
           cache: "pip"
-          cache-dependency-path: packages/ml/requirements.txt
+          cache-dependency-path: requirements.txt
 
       - name: Install uv
         run: pip install uv
 
-      - name: Install ML dependencies
-        run: uv pip install --system -r packages/ml/requirements.txt
-
-      - name: Run ML unit tests
+      - name: Install repository Python dependencies
         run: |
-          pytest packages/ml/tests/ \
-            --cov=packages/ml \
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m pip install pytest pytest-asyncio pytest-cov
+
+      - name: Run repository tests
+        run: |
+          pytest tests/ \
+            --cov=backend \
             --cov-report=xml \
+            --cov-report=term-missing \
             -v \
-            --tb=short \
-            --timeout=120
+            --tb=short
         env:
           PYTHONPATH: ${{ github.workspace }}
 
@@ -289,4 +289,4 @@ jobs:
       - name: pip-audit
         run: |
           pip install pip-audit
-          pip-audit -r apps/api/requirements.txt --format json || true
+          pip-audit -r backend/requirements.txt --format json || true
