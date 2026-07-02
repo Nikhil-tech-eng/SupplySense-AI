@@ -1,0 +1,16 @@
+{
+  "model": "Temporal Fusion Transformer",
+  "forecast_horizon_days": 7,
+  "encoder_length_days": 60,
+  "hidden_size": 64,
+  "attention_heads": 4,
+  "batch_size": 64,
+  "max_epochs": 50,
+  "validation_mae": 6.577947616577148,
+  "validation_rmse": 8.630535125732422,
+  "validation_mape_percent": 13.82465934753418,
+  "validation_wmape_percent": 12.705206871032715,
+  "best_checkpoint": "/content/drive/MyDrive/SupplySense/models/checkpoints/tft-best.ckpt",
+  "device": "cuda",
+  "gpu": "Tesla T4"
+}

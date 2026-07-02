@@ -1,0 +1,12 @@
+##FINAL## (for every time after installation run these code for opening)
+##Make sure docker is running before sending request
+
+T1: ->
+cd "c:\Users\nikhi\OneDrive\Desktop\JavaRoadmap\Projects\SupplySense"
+.\.venv\Scripts\Activate
+uvicorn backend.main:app --host 127.0.0.1 --port 8000 --log-level debug
+
+T2: ->
+cd "c:\Users\nikhi\OneDrive\Desktop\JavaRoadmap\Projects\SupplySense"
+pnpm --dir frontend dev
+http://localhost:3000

@@ -1,0 +1,156 @@
+{
+  "Copper": {
+    "commodity": "Copper",
+    "unit": "USD/lb",
+    "inventory_categories": [
+      "Electronics",
+      "Wiring",
+      "Cables"
+    ],
+    "fetched_at": "2026-09-14T22:34:58.529043",
+    "ticker_used": "HG=F",
+    "current_price": 6.401000022888184,
+    "previous_close": 6.4695000648498535,
+    "change_pct": -1.0588,
+    "volume": 101.0,
+    "1y_low": 4.541,
+    "1y_high": 6.8035,
+    "1y_avg": 5.8025,
+    "1y_std_dev": 0.5789,
+    "percentile_rank": 82.21,
+    "data_points": 251
+  },
+  "Steel": {
+    "commodity": "Steel",
+    "unit": "USD",
+    "inventory_categories": [
+      "Hardware",
+      "Construction",
+      "Outdoor",
+      "Indoor/Outdoor Games"
+    ],
+    "fetched_at": "2026-09-14T22:34:59.879336",
+    "ticker_used": "SLX",
+    "current_price": 106.11000061035156,
+    "previous_close": 108.97000122070312,
+    "change_pct": -2.6246,
+    "volume": 14543.0,
+    "1y_low": 71.82,
+    "1y_high": 113.57,
+    "1y_avg": 94.0311,
+    "1y_std_dev": 12.2311,
+    "percentile_rank": 82.13,
+    "data_points": 251
+  },
+  "Aluminum": {
+    "commodity": "Aluminum",
+    "unit": "USD/tonne",
+    "inventory_categories": [
+      "Sports",
+      "Outdoors"
+    ],
+    "fetched_at": "2026-09-14T22:35:01.657675",
+    "ticker_used": "ALI=F",
+    "current_price": 3410.5,
+    "previous_close": 3383.0,
+    "change_pct": 0.8129,
+    "volume": 793.0,
+    "1y_low": 2522.0,
+    "1y_high": 4195.0,
+    "1y_avg": 3207.5448,
+    "1y_std_dev": 395.5788,
+    "percentile_rank": 53.11,
+    "data_points": 251
+  },
+  "Crude Oil / Diesel": {
+    "commodity": "Crude Oil / Diesel",
+    "unit": "USD/barrel",
+    "inventory_categories": [
+      "Logistics",
+      "Transportation"
+    ],
+    "fetched_at": "2026-09-14T22:35:03.439413",
+    "ticker_used": "CL=F",
+    "current_price": 101.9800033569336,
+    "previous_close": 100.05000305175781,
+    "change_pct": 1.929,
+    "volume": 1022.0,
+    "1y_low": 55.27,
+    "1y_high": 112.95,
+    "1y_avg": 75.9466,
+    "1y_std_dev": 16.1387,
+    "percentile_rank": 80.98,
+    "data_points": 251
+  },
+  "Gold": {
+    "commodity": "Gold",
+    "unit": "USD/oz",
+    "inventory_categories": [
+      "Jewelry",
+      "Accessories"
+    ],
+    "fetched_at": "2026-09-14T22:35:05.609521",
+    "ticker_used": "GC=F",
+    "current_price": 4336.5,
+    "previous_close": 4408.89990234375,
+    "change_pct": -1.6421,
+    "volume": 1069.0,
+    "1y_low": 3643.7,
+    "1y_high": 5318.3999,
+    "1y_avg": 4416.3422,
+    "1y_std_dev": 381.0396,
+    "percentile_rank": 41.37,
+    "data_points": 251
+  },
+  "Cotton": {
+    "commodity": "Cotton",
+    "unit": "USD/lb",
+    "inventory_categories": [
+      "Apparel",
+      "Women's Apparel",
+      "Men's Apparel",
+      "Clothing",
+      "Women's Clothing",
+      "Men's Clothing",
+      "Footwear",
+      "Men's Footwear",
+      "Cleats",
+      "Kids",
+      "Women's Footwear"
+    ],
+    "fetched_at": "2026-09-14T22:35:08.333923",
+    "ticker_used": "CT=F",
+    "current_price": 85.04000091552734,
+    "previous_close": 82.37999725341797,
+    "change_pct": 3.2289,
+    "volume": 23308.0,
+    "1y_low": 61.06,
+    "1y_high": 91.7,
+    "1y_avg": 70.8975,
+    "1y_std_dev": 8.3873,
+    "percentile_rank": 78.26,
+    "data_points": 251
+  },
+  "Rubber": {
+    "commodity": "Rubber",
+    "unit": "USD",
+    "inventory_categories": [
+      "Shoes",
+      "Athletic Wear",
+      "Fan Shop",
+      "Fitness"
+    ],
+    "fetched_at": "2026-09-14T22:35:13.055961",
+    "ticker_used": "NTR",
+    "current_price": 77.0,
+    "previous_close": 78.44999694824219,
+    "change_pct": -1.8483,
+    "volume": 2968839.0,
+    "1y_low": 53.64,
+    "1y_high": 83.94,
+    "1y_avg": 66.939,
+    "1y_std_dev": 7.0428,
+    "percentile_rank": 77.1,
+    "data_points": 251
+  }
+}

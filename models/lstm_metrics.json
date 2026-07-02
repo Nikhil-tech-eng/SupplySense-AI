@@ -1,0 +1,7 @@
+{
+    "test_mape": 13.983813285827637,
+    "test_mae": 6.434107780456543,
+    "test_rmse": 8.381196022033691,
+    "trained_on": "single series",
+    "model_type": "LSTM"
+}

@@ -1,0 +1,2063 @@
+{
+  "info": {
+    "_postman_id": "7b9f1d0e-5f7e-4f68-9a42-suppliesense-full-api-smoke",
+    "name": "SupplySense - Full Backend API Smoke Test",
+    "description": "Expanded backend smoke-test collection generated from the SupplySense FastAPI router definitions. Run the whole collection from the Collection Runner.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8000",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Core",
+      "item": [
+        {
+          "name": "Health",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/health"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "item": [
+        {
+          "name": "KPIs",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/dashboard/kpis"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Demand Trend",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/dashboard/demand-trend"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Top Categories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/dashboard/top-categories"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Regional Demand",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/dashboard/regional-demand"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Forecast",
+      "item": [
+        {
+          "name": "Demand Series",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/forecast/demand-series?limit=60"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Demand Series - Filtered",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/forecast/demand-series?category=Computers&region=Western%20Europe&limit=30"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Categories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/forecast/categories"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Regions",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/forecast/regions"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Model Comparison",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/forecast/model-comparison"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "TFT Predict",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/forecast/tft-predict?category=Computers&region=Western%20Europe"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Inventory",
+      "item": [
+        {
+          "name": "Summary",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/inventory/summary"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Stock Status Distribution",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/inventory/stock-status-distribution"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "ABC Analysis",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/inventory/abc-analysis"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Low Stock Items",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/inventory/low-stock-items"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Seasonality Trend",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/inventory/seasonality-trend"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Suppliers",
+      "item": [
+        {
+          "name": "All Suppliers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/suppliers/all"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Top Suppliers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/suppliers/top"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Risk Distribution",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/suppliers/risk-distribution"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Score Breakdown",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/suppliers/score-breakdown"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Market",
+      "item": [
+        {
+          "name": "Commodity Prices",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/market/commodity-prices"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Price History",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/market/price-history"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Analysis",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/market/analysis"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Live Summary",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/market/live-summary"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Alerts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/market/alerts"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Procurement",
+      "item": [
+        {
+          "name": "Delivery Analysis",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/procurement/delivery-analysis"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Spend By Category",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/procurement/spend-by-category"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Monthly Spend",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/procurement/monthly-spend"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Delivery Status",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/procurement/delivery-status"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Logistics",
+      "item": [
+        {
+          "name": "Shipping Summary",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/logistics/shipping-summary"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Regional Performance",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/logistics/regional-performance"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Delay Distribution",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/logistics/delay-distribution"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "KPIs",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/logistics/kpis"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Risk",
+      "item": [
+        {
+          "name": "Overview",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/risk/overview"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Matrix Data",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/risk/matrix-data"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Critical Alerts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/risk/critical-alerts"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Supplier Distribution",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/risk/supplier-distribution"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Warehouse",
+      "item": [
+        {
+          "name": "Occupancy By Region",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/warehouse/occupancy-by-region"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Stock By Store",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/warehouse/stock-by-store"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "KPIs",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/warehouse/kpis"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Transfer Suggestions",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/warehouse/transfer-suggestions"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Grid Sample",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/warehouse/grid-sample"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Analytics",
+      "item": [
+        {
+          "name": "Correlation Matrix",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/analytics/correlation-matrix"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Distribution - price",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/analytics/distribution/price"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Outliers",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/analytics/outliers"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Summary Stats",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/analytics/summary-stats"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Simulator",
+      "item": [
+        {
+          "name": "Baseline",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/simulator/baseline"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Run Scenario - Baseline",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/simulator/run",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"demand_change_pct\": 0,\n  \"lead_time_multiplier\": 1.0,\n  \"price_change_pct\": 0\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Run Scenario - Stress",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/simulator/run",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"demand_change_pct\": 25,\n  \"lead_time_multiplier\": 1.5,\n  \"price_change_pct\": 10\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "AI Copilot",
+      "item": [
+        {
+          "name": "Query - Help",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/copilot/query",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"help\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Query - Inventory",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/copilot/query",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"What is our current inventory and stock status?\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Query - Suppliers",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/copilot/query",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"Who are our top performing suppliers?\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Query - Risk",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/copilot/query",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"What is our overall risk level?\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Query - Demand",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/copilot/query",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"What is our top demand category?\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Query - Delivery",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/copilot/query",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"What is our late delivery rate?\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Query - Market",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/copilot/query",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"What are current commodity prices?\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Explainability",
+      "item": [
+        {
+          "name": "Feature Importance",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/explainability/shap-values"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Model Info",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/explainability/model-info"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Decision Trace",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/explainability/decision-trace"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "MLOps",
+      "item": [
+        {
+          "name": "Experiment Runs",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/mlops/experiment-runs"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Model Registry",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/mlops/model-registry"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "DAG Status",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/mlops/dag-status"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Weather",
+      "item": [
+        {
+          "name": "Impact Analysis",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/weather/impact-analysis"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Seasonal Impact",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/weather/seasonal-impact"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Conditions List",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/weather/conditions-list"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Category Weather Matrix",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/weather/category-weather-matrix"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Decisions",
+      "item": [
+        {
+          "name": "Decision Log",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/decisions/log"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Decision Summary",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/decisions/summary"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Alerts",
+      "item": [
+        {
+          "name": "Active Alerts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/alerts/active"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Alert Summary",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/alerts/summary"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "All Alerts",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/alerts/all"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Admin",
+      "item": [
+        {
+          "name": "System Health",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/admin/system-health"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        },
+        {
+          "name": "Table Stats",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": "{{baseUrl}}/api/admin/table-stats"
+          },
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"HTTP status is successful or validation-related\", function () {",
+                  "    pm.expect([200, 201, 202, 204, 422]).to.include(pm.response.code);",
+                  "});",
+                  "pm.test(\"Response time is under 10 seconds\", function () {",
+                  "    pm.expect(pm.response.responseTime).to.be.below(10000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "response": []
+        }
+      ]
+    }
+  ]
+}

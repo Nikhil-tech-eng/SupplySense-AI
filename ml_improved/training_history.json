@@ -1,0 +1,30 @@
+    {
+    "runs": [
+        {
+        "run_id": "LSTM-20260917",
+        "experiment": "LSTM Demand Forecasting",
+        "status": "FINISHED",
+        "source": "Google Colab",
+        "start_time": "2026-09-17T18:24:26",
+        "metrics": {
+            "test_mape": 13.9838,
+            "test_mae": 6.4341,
+            "test_rmse": 8.3812
+        },
+        "model": "LSTM"
+        },
+        {
+        "run_id": "TFT-20260917",
+        "experiment": "TFT Demand Forecasting",
+        "status": "FINISHED",
+        "source": "Google Colab",
+        "start_time": "2026-09-17T18:26:00",
+        "metrics": {
+            "test_mape": 13.8247,
+            "test_mae": 6.5779,
+            "test_rmse": 8.6305
+        },
+        "model": "TFT"
+        }
+    ]
+    }

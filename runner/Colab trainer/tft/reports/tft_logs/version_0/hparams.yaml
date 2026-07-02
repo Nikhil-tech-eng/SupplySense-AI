@@ -1,0 +1,2787 @@
+attention_head_size: 4
+categorical_groups: {}
+causal_attention: true
+dataset_parameters:
+  add_encoder_length: true
+  add_relative_time_idx: true
+  add_target_scales: true
+  allow_missing_timesteps: false
+  categorical_encoders:
+    __group_id__sku_id: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        SKU001: 0
+        SKU002: 1
+        SKU003: 2
+        SKU004: 3
+        SKU005: 4
+        SKU006: 5
+        SKU007: 6
+        SKU008: 7
+        SKU009: 8
+        SKU010: 9
+        SKU011: 10
+        SKU012: 11
+        SKU013: 12
+        SKU014: 13
+        SKU015: 14
+        SKU016: 15
+        SKU017: 16
+        SKU018: 17
+        SKU019: 18
+        SKU020: 19
+        SKU021: 20
+        SKU022: 21
+        SKU023: 22
+        SKU024: 23
+        SKU025: 24
+        SKU026: 25
+        SKU027: 26
+        SKU028: 27
+        SKU029: 28
+        SKU030: 29
+        SKU031: 30
+        SKU032: 31
+        SKU033: 32
+        SKU034: 33
+        SKU035: 34
+        SKU036: 35
+        SKU037: 36
+        SKU038: 37
+        SKU039: 38
+        SKU040: 39
+        SKU041: 40
+        SKU042: 41
+        SKU043: 42
+        SKU044: 43
+        SKU045: 44
+        SKU046: 45
+        SKU047: 46
+        SKU048: 47
+        SKU049: 48
+        SKU050: 49
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - &id001 !!python/name:numpy.ndarray ''
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 50
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U6
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 24
+          - 4
+          - 8
+        - false
+        - !!binary |
+          UwAAAEsAAABVAAAAMAAAADAAAAAxAAAAUwAAAEsAAABVAAAAMAAAADAAAAAyAAAAUwAAAEsAAABV
+          AAAAMAAAADAAAAAzAAAAUwAAAEsAAABVAAAAMAAAADAAAAA0AAAAUwAAAEsAAABVAAAAMAAAADAA
+          AAA1AAAAUwAAAEsAAABVAAAAMAAAADAAAAA2AAAAUwAAAEsAAABVAAAAMAAAADAAAAA3AAAAUwAA
+          AEsAAABVAAAAMAAAADAAAAA4AAAAUwAAAEsAAABVAAAAMAAAADAAAAA5AAAAUwAAAEsAAABVAAAA
+          MAAAADEAAAAwAAAAUwAAAEsAAABVAAAAMAAAADEAAAAxAAAAUwAAAEsAAABVAAAAMAAAADEAAAAy
+          AAAAUwAAAEsAAABVAAAAMAAAADEAAAAzAAAAUwAAAEsAAABVAAAAMAAAADEAAAA0AAAAUwAAAEsA
+          AABVAAAAMAAAADEAAAA1AAAAUwAAAEsAAABVAAAAMAAAADEAAAA2AAAAUwAAAEsAAABVAAAAMAAA
+          ADEAAAA3AAAAUwAAAEsAAABVAAAAMAAAADEAAAA4AAAAUwAAAEsAAABVAAAAMAAAADEAAAA5AAAA
+          UwAAAEsAAABVAAAAMAAAADIAAAAwAAAAUwAAAEsAAABVAAAAMAAAADIAAAAxAAAAUwAAAEsAAABV
+          AAAAMAAAADIAAAAyAAAAUwAAAEsAAABVAAAAMAAAADIAAAAzAAAAUwAAAEsAAABVAAAAMAAAADIA
+          AAA0AAAAUwAAAEsAAABVAAAAMAAAADIAAAA1AAAAUwAAAEsAAABVAAAAMAAAADIAAAA2AAAAUwAA
+          AEsAAABVAAAAMAAAADIAAAA3AAAAUwAAAEsAAABVAAAAMAAAADIAAAA4AAAAUwAAAEsAAABVAAAA
+          MAAAADIAAAA5AAAAUwAAAEsAAABVAAAAMAAAADMAAAAwAAAAUwAAAEsAAABVAAAAMAAAADMAAAAx
+          AAAAUwAAAEsAAABVAAAAMAAAADMAAAAyAAAAUwAAAEsAAABVAAAAMAAAADMAAAAzAAAAUwAAAEsA
+          AABVAAAAMAAAADMAAAA0AAAAUwAAAEsAAABVAAAAMAAAADMAAAA1AAAAUwAAAEsAAABVAAAAMAAA
+          ADMAAAA2AAAAUwAAAEsAAABVAAAAMAAAADMAAAA3AAAAUwAAAEsAAABVAAAAMAAAADMAAAA4AAAA
+          UwAAAEsAAABVAAAAMAAAADMAAAA5AAAAUwAAAEsAAABVAAAAMAAAADQAAAAwAAAAUwAAAEsAAABV
+          AAAAMAAAADQAAAAxAAAAUwAAAEsAAABVAAAAMAAAADQAAAAyAAAAUwAAAEsAAABVAAAAMAAAADQA
+          AAAzAAAAUwAAAEsAAABVAAAAMAAAADQAAAA0AAAAUwAAAEsAAABVAAAAMAAAADQAAAA1AAAAUwAA
+          AEsAAABVAAAAMAAAADQAAAA2AAAAUwAAAEsAAABVAAAAMAAAADQAAAA3AAAAUwAAAEsAAABVAAAA
+          MAAAADQAAAA4AAAAUwAAAEsAAABVAAAAMAAAADQAAAA5AAAAUwAAAEsAAABVAAAAMAAAADUAAAAw
+          AAAA
+      warn: true
+    __group_id__warehouse_id: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        WH001: 0
+        WH002: 1
+        WH003: 2
+        WH004: 3
+        WH005: 4
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 5
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U5
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 20
+          - 4
+          - 8
+        - false
+        - !!binary |
+          VwAAAEgAAAAwAAAAMAAAADEAAABXAAAASAAAADAAAAAwAAAAMgAAAFcAAABIAAAAMAAAADAAAAAz
+          AAAAVwAAAEgAAAAwAAAAMAAAADQAAABXAAAASAAAADAAAAAwAAAANQAAAA==
+      warn: true
+    abc_class: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        A: 0
+        B: 1
+        C: 2
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 3
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U1
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 4
+          - 4
+          - 8
+        - false
+        - !!binary |
+          QQAAAEIAAABDAAAA
+      warn: true
+    category: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        Apparel: 0
+        Electronics: 1
+        Grocery: 2
+        Home: 3
+        Personal Care: 4
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 5
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U13
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 52
+          - 4
+          - 8
+        - false
+        - !!binary |
+          QQAAAHAAAABwAAAAYQAAAHIAAABlAAAAbAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEUAAABs
+          AAAAZQAAAGMAAAB0AAAAcgAAAG8AAABuAAAAaQAAAGMAAABzAAAAAAAAAAAAAABHAAAAcgAAAG8A
+          AABjAAAAZQAAAHIAAAB5AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAASAAAAG8AAABtAAAAZQAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAABlAAAAcgAAAHMAAABvAAAA
+          bgAAAGEAAABsAAAAIAAAAEMAAABhAAAAcgAAAGUAAAA=
+      warn: true
+    day_of_week: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        '0': 0
+        '1': 1
+        '2': 2
+        '3': 3
+        '4': 4
+        '5': 5
+        '6': 6
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 7
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U1
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 4
+          - 4
+          - 8
+        - false
+        - !!binary |
+          MAAAADEAAAAyAAAAMwAAADQAAAA1AAAANgAAAA==
+      warn: true
+    holiday_name: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        Christmas: 0
+        Diwali: 1
+        Diwali Holiday: 2
+        Dussehra: 3
+        Holi: 4
+        Independence Day: 5
+        Janmashtami: 6
+        Makar Sankranti: 7
+        New Year: 8
+        None: 9
+        Republic Day: 10
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 11
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U16
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 64
+          - 4
+          - 8
+        - false
+        - !!binary |
+          QwAAAGgAAAByAAAAaQAAAHMAAAB0AAAAbQAAAGEAAABzAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAEQAAABpAAAAdwAAAGEAAABsAAAAaQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAABEAAAAaQAAAHcAAABhAAAAbAAAAGkAAAAgAAAASAAAAG8AAABsAAAAaQAA
+          AGQAAABhAAAAeQAAAAAAAAAAAAAARAAAAHUAAABzAAAAcwAAAGUAAABoAAAAcgAAAGEAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEgAAABvAAAAbAAAAGkAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABJAAAAbgAAAGQAAABlAAAAcAAAAGUA
+          AABuAAAAZAAAAGUAAABuAAAAYwAAAGUAAAAgAAAARAAAAGEAAAB5AAAASgAAAGEAAABuAAAAbQAA
+          AGEAAABzAAAAaAAAAHQAAABhAAAAbQAAAGkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAE0AAABhAAAA
+          awAAAGEAAAByAAAAIAAAAFMAAABhAAAAbgAAAGsAAAByAAAAYQAAAG4AAAB0AAAAaQAAAAAAAABO
+          AAAAZQAAAHcAAAAgAAAAWQAAAGUAAABhAAAAcgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAATgAAAG8AAABuAAAAZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAFIAAABlAAAAcAAAAHUAAABiAAAAbAAAAGkAAABjAAAAIAAAAEQAAABhAAAA
+          eQAAAAAAAAAAAAAAAAAAAAAAAAA=
+      warn: true
+    is_weekend: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        'False': 0
+        'True': 1
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 2
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U5
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 20
+          - 4
+          - 8
+        - false
+        - !!binary |
+          RgAAAGEAAABsAAAAcwAAAGUAAABUAAAAcgAAAHUAAABlAAAAAAAAAA==
+      warn: true
+    lifecycle_status: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        Active: 0
+        Discontinued: 1
+        Seasonal: 2
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 3
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U12
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 48
+          - 4
+          - 8
+        - false
+        - !!binary |
+          QQAAAGMAAAB0AAAAaQAAAHYAAABlAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARAAAAGkAAABz
+          AAAAYwAAAG8AAABuAAAAdAAAAGkAAABuAAAAdQAAAGUAAABkAAAAUwAAAGUAAABhAAAAcwAAAG8A
+          AABuAAAAYQAAAGwAAAAAAAAAAAAAAAAAAAAAAAAA
+      warn: true
+    month: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        '1': 0
+        '10': 1
+        '11': 2
+        '12': 3
+        '2': 4
+        '3': 5
+        '4': 6
+        '5': 7
+        '6': 8
+        '7': 9
+        '8': 10
+        '9': 11
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 12
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U2
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 8
+          - 4
+          - 8
+        - false
+        - !!binary |
+          MQAAAAAAAAAxAAAAMAAAADEAAAAxAAAAMQAAADIAAAAyAAAAAAAAADMAAAAAAAAANAAAAAAAAAA1
+          AAAAAAAAADYAAAAAAAAANwAAAAAAAAA4AAAAAAAAADkAAAAAAAAA
+      warn: true
+    promotion_type: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        BOGO: 0
+        Bundle: 1
+        Clearance: 2
+        Discount: 3
+        None: 4
+        Seasonal: 5
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 6
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U9
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 36
+          - 4
+          - 8
+        - false
+        - !!binary |
+          QgAAAE8AAABHAAAATwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQgAAAHUAAABuAAAAZAAAAGwAAABl
+          AAAAAAAAAAAAAAAAAAAAQwAAAGwAAABlAAAAYQAAAHIAAABhAAAAbgAAAGMAAABlAAAARAAAAGkA
+          AABzAAAAYwAAAG8AAAB1AAAAbgAAAHQAAAAAAAAATgAAAG8AAABuAAAAZQAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAUwAAAGUAAABhAAAAcwAAAG8AAABuAAAAYQAAAGwAAAAAAAAA
+      warn: true
+    sku_id: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        SKU001: 0
+        SKU002: 1
+        SKU003: 2
+        SKU004: 3
+        SKU005: 4
+        SKU006: 5
+        SKU007: 6
+        SKU008: 7
+        SKU009: 8
+        SKU010: 9
+        SKU011: 10
+        SKU012: 11
+        SKU013: 12
+        SKU014: 13
+        SKU015: 14
+        SKU016: 15
+        SKU017: 16
+        SKU018: 17
+        SKU019: 18
+        SKU020: 19
+        SKU021: 20
+        SKU022: 21
+        SKU023: 22
+        SKU024: 23
+        SKU025: 24
+        SKU026: 25
+        SKU027: 26
+        SKU028: 27
+        SKU029: 28
+        SKU030: 29
+        SKU031: 30
+        SKU032: 31
+        SKU033: 32
+        SKU034: 33
+        SKU035: 34
+        SKU036: 35
+        SKU037: 36
+        SKU038: 37
+        SKU039: 38
+        SKU040: 39
+        SKU041: 40
+        SKU042: 41
+        SKU043: 42
+        SKU044: 43
+        SKU045: 44
+        SKU046: 45
+        SKU047: 46
+        SKU048: 47
+        SKU049: 48
+        SKU050: 49
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 50
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U6
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 24
+          - 4
+          - 8
+        - false
+        - !!binary |
+          UwAAAEsAAABVAAAAMAAAADAAAAAxAAAAUwAAAEsAAABVAAAAMAAAADAAAAAyAAAAUwAAAEsAAABV
+          AAAAMAAAADAAAAAzAAAAUwAAAEsAAABVAAAAMAAAADAAAAA0AAAAUwAAAEsAAABVAAAAMAAAADAA
+          AAA1AAAAUwAAAEsAAABVAAAAMAAAADAAAAA2AAAAUwAAAEsAAABVAAAAMAAAADAAAAA3AAAAUwAA
+          AEsAAABVAAAAMAAAADAAAAA4AAAAUwAAAEsAAABVAAAAMAAAADAAAAA5AAAAUwAAAEsAAABVAAAA
+          MAAAADEAAAAwAAAAUwAAAEsAAABVAAAAMAAAADEAAAAxAAAAUwAAAEsAAABVAAAAMAAAADEAAAAy
+          AAAAUwAAAEsAAABVAAAAMAAAADEAAAAzAAAAUwAAAEsAAABVAAAAMAAAADEAAAA0AAAAUwAAAEsA
+          AABVAAAAMAAAADEAAAA1AAAAUwAAAEsAAABVAAAAMAAAADEAAAA2AAAAUwAAAEsAAABVAAAAMAAA
+          ADEAAAA3AAAAUwAAAEsAAABVAAAAMAAAADEAAAA4AAAAUwAAAEsAAABVAAAAMAAAADEAAAA5AAAA
+          UwAAAEsAAABVAAAAMAAAADIAAAAwAAAAUwAAAEsAAABVAAAAMAAAADIAAAAxAAAAUwAAAEsAAABV
+          AAAAMAAAADIAAAAyAAAAUwAAAEsAAABVAAAAMAAAADIAAAAzAAAAUwAAAEsAAABVAAAAMAAAADIA
+          AAA0AAAAUwAAAEsAAABVAAAAMAAAADIAAAA1AAAAUwAAAEsAAABVAAAAMAAAADIAAAA2AAAAUwAA
+          AEsAAABVAAAAMAAAADIAAAA3AAAAUwAAAEsAAABVAAAAMAAAADIAAAA4AAAAUwAAAEsAAABVAAAA
+          MAAAADIAAAA5AAAAUwAAAEsAAABVAAAAMAAAADMAAAAwAAAAUwAAAEsAAABVAAAAMAAAADMAAAAx
+          AAAAUwAAAEsAAABVAAAAMAAAADMAAAAyAAAAUwAAAEsAAABVAAAAMAAAADMAAAAzAAAAUwAAAEsA
+          AABVAAAAMAAAADMAAAA0AAAAUwAAAEsAAABVAAAAMAAAADMAAAA1AAAAUwAAAEsAAABVAAAAMAAA
+          ADMAAAA2AAAAUwAAAEsAAABVAAAAMAAAADMAAAA3AAAAUwAAAEsAAABVAAAAMAAAADMAAAA4AAAA
+          UwAAAEsAAABVAAAAMAAAADMAAAA5AAAAUwAAAEsAAABVAAAAMAAAADQAAAAwAAAAUwAAAEsAAABV
+          AAAAMAAAADQAAAAxAAAAUwAAAEsAAABVAAAAMAAAADQAAAAyAAAAUwAAAEsAAABVAAAAMAAAADQA
+          AAAzAAAAUwAAAEsAAABVAAAAMAAAADQAAAA0AAAAUwAAAEsAAABVAAAAMAAAADQAAAA1AAAAUwAA
+          AEsAAABVAAAAMAAAADQAAAA2AAAAUwAAAEsAAABVAAAAMAAAADQAAAA3AAAAUwAAAEsAAABVAAAA
+          MAAAADQAAAA4AAAAUwAAAEsAAABVAAAAMAAAADQAAAA5AAAAUwAAAEsAAABVAAAAMAAAADUAAAAw
+          AAAA
+      warn: true
+    subcategory: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        Accessories: 0
+        Audio: 1
+        Baby Care: 2
+        Bath Textiles: 3
+        Bedding: 4
+        Beverages: 5
+        Body Care: 6
+        Breakfast Foods: 7
+        Casualwear: 8
+        Chargers: 9
+        Cleaning Supplies: 10
+        Computer Accessories: 11
+        Condiments: 12
+        Cooking Oils: 13
+        Cookware: 14
+        Deodorants: 15
+        Dinnerware: 16
+        Furniture: 17
+        Hair Care: 18
+        Hand Care: 19
+        Kitchen Appliances: 20
+        Kitchenware: 21
+        Lighting: 22
+        Menswear: 23
+        Oral Care: 24
+        Power Accessories: 25
+        Pulses: 26
+        Skin Care: 27
+        Smart Lighting: 28
+        Sportswear: 29
+        Spreads: 30
+        Staples: 31
+        Storage: 32
+        Streaming Devices: 33
+        Sun Care: 34
+        Womenswear: 35
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 36
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U20
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 80
+          - 4
+          - 8
+        - false
+        - !!binary |
+          QQAAAGMAAABjAAAAZQAAAHMAAABzAAAAbwAAAHIAAABpAAAAZQAAAHMAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBAAAAdQAAAGQAAABpAAAAbwAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEIAAABhAAAAYgAA
+          AHkAAAAgAAAAQwAAAGEAAAByAAAAZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAQgAAAGEAAAB0AAAAaAAAACAAAABUAAAAZQAAAHgAAAB0AAAAaQAAAGwAAABl
+          AAAAcwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABCAAAAZQAAAGQAAABkAAAAaQAAAG4A
+          AABnAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AEIAAABlAAAAdgAAAGUAAAByAAAAYQAAAGcAAABlAAAAcwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQgAAAG8AAABkAAAAeQAAACAAAABDAAAAYQAAAHIAAABl
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABCAAAAcgAAAGUA
+          AABhAAAAawAAAGYAAABhAAAAcwAAAHQAAAAgAAAARgAAAG8AAABvAAAAZAAAAHMAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAEMAAABhAAAAcwAAAHUAAABhAAAAbAAAAHcAAABlAAAAYQAAAHIAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQwAAAGgAAABhAAAAcgAAAGcAAABl
+          AAAAcgAAAHMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AABDAAAAbAAAAGUAAABhAAAAbgAAAGkAAABuAAAAZwAAACAAAABTAAAAdQAAAHAAAABwAAAAbAAA
+          AGkAAABlAAAAcwAAAAAAAAAAAAAAAAAAAEMAAABvAAAAbQAAAHAAAAB1AAAAdAAAAGUAAAByAAAA
+          IAAAAEEAAABjAAAAYwAAAGUAAABzAAAAcwAAAG8AAAByAAAAaQAAAGUAAABzAAAAQwAAAG8AAABu
+          AAAAZAAAAGkAAABtAAAAZQAAAG4AAAB0AAAAcwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAABDAAAAbwAAAG8AAABrAAAAaQAAAG4AAABnAAAAIAAAAE8AAABpAAAAbAAA
+          AHMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEMAAABvAAAAbwAAAGsAAAB3AAAA
+          YQAAAHIAAABlAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAARAAAAGUAAABvAAAAZAAAAG8AAAByAAAAYQAAAG4AAAB0AAAAcwAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABEAAAAaQAAAG4AAABuAAAAZQAAAHIAAAB3AAAAYQAA
+          AHIAAABlAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEYAAAB1AAAA
+          cgAAAG4AAABpAAAAdAAAAHUAAAByAAAAZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAASAAAAGEAAABpAAAAcgAAACAAAABDAAAAYQAAAHIAAABlAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABIAAAAYQAAAG4AAABkAAAAIAAA
+          AEMAAABhAAAAcgAAAGUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAEsAAABpAAAAdAAAAGMAAABoAAAAZQAAAG4AAAAgAAAAQQAAAHAAAABwAAAAbAAAAGkAAABh
+          AAAAbgAAAGMAAABlAAAAcwAAAAAAAAAAAAAASwAAAGkAAAB0AAAAYwAAAGgAAABlAAAAbgAAAHcA
+          AABhAAAAcgAAAGUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABMAAAAaQAA
+          AGcAAABoAAAAdAAAAGkAAABuAAAAZwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAE0AAABlAAAAbgAAAHMAAAB3AAAAZQAAAGEAAAByAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAATwAAAHIAAABhAAAAbAAAACAA
+          AABDAAAAYQAAAHIAAABlAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAABQAAAAbwAAAHcAAABlAAAAcgAAACAAAABBAAAAYwAAAGMAAABlAAAAcwAAAHMAAABvAAAA
+          cgAAAGkAAABlAAAAcwAAAAAAAAAAAAAAAAAAAFAAAAB1AAAAbAAAAHMAAABlAAAAcwAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUwAAAGsA
+          AABpAAAAbgAAACAAAABDAAAAYQAAAHIAAABlAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAABTAAAAbQAAAGEAAAByAAAAdAAAACAAAABMAAAAaQAAAGcAAABoAAAA
+          dAAAAGkAAABuAAAAZwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFMAAABwAAAAbwAAAHIAAAB0
+          AAAAcwAAAHcAAABlAAAAYQAAAHIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAUwAAAHAAAAByAAAAZQAAAGEAAABkAAAAcwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABTAAAAdAAAAGEAAABwAAAAbAAAAGUAAABzAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFMAAAB0
+          AAAAbwAAAHIAAABhAAAAZwAAAGUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAUwAAAHQAAAByAAAAZQAAAGEAAABtAAAAaQAAAG4AAABnAAAAIAAA
+          AEQAAABlAAAAdgAAAGkAAABjAAAAZQAAAHMAAAAAAAAAAAAAAAAAAABTAAAAdQAAAG4AAAAgAAAA
+          QwAAAGEAAAByAAAAZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+          AAAAAAAAAFcAAABvAAAAbQAAAGUAAABuAAAAcwAAAHcAAABlAAAAYQAAAHIAAAAAAAAAAAAAAAAA
+          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      warn: true
+    warehouse_id: !!python/object:pytorch_forecasting.data.encoders.NaNLabelEncoder
+      add_nan: false
+      classes_:
+        WH001: 0
+        WH002: 1
+        WH003: 2
+        WH004: 3
+        WH005: 4
+      classes_vector_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 5
+        - !!python/object/apply:numpy.dtype
+          args:
+          - U5
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - 20
+          - 4
+          - 8
+        - false
+        - !!binary |
+          VwAAAEgAAAAwAAAAMAAAADEAAABXAAAASAAAADAAAAAwAAAAMgAAAFcAAABIAAAAMAAAADAAAAAz
+          AAAAVwAAAEgAAAAwAAAAMAAAADQAAABXAAAASAAAADAAAAAwAAAANQAAAA==
+      warn: true
+  constant_fill_strategy: null
+  group_ids:
+  - sku_id
+  - warehouse_id
+  lags: null
+  max_encoder_length: 60
+  max_prediction_length: 7
+  min_encoder_length: 60
+  min_prediction_idx: 28
+  min_prediction_length: 7
+  predict_mode: false
+  randomize_length: null
+  scalers:
+    competitor_price: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - &id003 !!python/object/apply:numpy.dtype
+          args:
+          - O8
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - '|'
+          - null
+          - null
+          - null
+          - -1
+          - -1
+          - 63
+        - false
+        - - competitor_price
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - &id002 !!python/object/apply:numpy.dtype
+          args:
+          - f8
+          - false
+          - true
+          state: !!python/tuple
+          - 3
+          - <
+          - null
+          - null
+          - null
+          - -1
+          - -1
+          - 0
+        - false
+        - !!binary |
+          avtq3WLkQUA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - &id004 !!python/object/apply:numpy.dtype
+        args:
+        - i8
+        - false
+        - true
+        state: !!python/tuple
+        - 3
+        - <
+        - null
+        - null
+        - null
+        - -1
+        - -1
+        - 0
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          R9zOhFBYQEA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          aNDngIiykEA=
+      with_mean: true
+      with_std: true
+    competitor_price_index: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - competitor_price_index
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          179TYhQA8D8=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          KsaUL38Hpz8=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          5i8ElsiSYD8=
+      with_mean: true
+      with_std: true
+    economic_index: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - economic_index
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          dZpinL7MWEA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          pjyuno5J+j8=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          4MAK1zCYBUA=
+      with_mean: true
+      with_std: true
+    encoder_length: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - encoder_length
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          AAAAAAAAAAA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          AAAAAAAA8D8=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          AAAAAAAAAAA=
+      with_mean: true
+      with_std: true
+    lag_1: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - lag_1
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          QH8VhabfRkA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          jRuleKRZNUA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          6kEK+UV9fEA=
+      with_mean: true
+      with_std: true
+    lag_14: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - lag_14
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          /iICSyrVRkA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          PPbLy4pRNUA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          Hd366KtnfEA=
+      with_mean: true
+      with_std: true
+    lag_28: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - lag_28
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          IIZe3G7LRkA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          pbKVNYRKNUA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          gBLdF/ZUfEA=
+      with_mean: true
+      with_std: true
+    lag_7: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - lag_7
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          SrVIHK7aRkA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          kBTIMEBVNUA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          qwoVu45xfEA=
+      with_mean: true
+      with_std: true
+    marketing_spend: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - marketing_spend
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          zqcqG07JckA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          vO80RBuSYkA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          1FhCi/ON1UA=
+      with_mean: true
+      with_std: true
+    precipitation_mm: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - precipitation_mm
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          vMzYpmUIDkA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          gXzEClABJkA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          phouOZxDXkA=
+      with_mean: true
+      with_std: true
+    promotion_discount_pct: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - promotion_discount_pct
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          uwie2XXVBUA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          ZWOMujcvIEA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          ltpCzfpeUEA=
+      with_mean: true
+      with_std: true
+    promotion_flag: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - promotion_flag
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          myUyF2KLvz8=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          C4/3skIJ1T8=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          STrpcVSouz8=
+      with_mean: true
+      with_std: true
+    relative_time_idx: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - relative_time_idx
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          AAAAAAAAAAA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          AAAAAAAA8D8=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          AAAAAAAAAAA=
+      with_mean: true
+      with_std: true
+    rolling_mean_14: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - rolling_mean_14
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          2wXdm6TaRkA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          w/ALMLHmM0A=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          surr/+LAeEA=
+      with_mean: true
+      with_std: true
+    rolling_mean_28: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - rolling_mean_28
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          7Xm+oHzVRkA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          7sfrU7XRM0A=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          DGeHQMuMeEA=
+      with_mean: true
+      with_std: true
+    rolling_mean_7: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - rolling_mean_7
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          cATVOGHdRkA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          ZBXOo6cENEA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          gI4xdKQLeUA=
+      with_mean: true
+      with_std: true
+    selling_price: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - selling_price
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          XI/C9SjcQUA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          ROA8H40yQEA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          0LNZ9bllkEA=
+      with_mean: true
+      with_std: true
+    temperature_c: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - temperature_c
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          MGhj7mSkOUA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          hS8CHcpCFEA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          gOXtFRCoOUA=
+      with_mean: true
+      with_std: true
+    time_idx: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - time_idx
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          AAAAAADQeEA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          xsxMVZWqakA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          AAAAAMA45kA=
+      with_mean: true
+      with_std: true
+    units_sold_center: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - units_sold_center
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          bxKDcJzfRkA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          ucrImVyEM0A=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          1EA+56LOd0A=
+      with_mean: true
+      with_std: true
+    units_sold_scale: !!python/object:sklearn.preprocessing._data.StandardScaler
+      _sklearn_version: 1.6.1
+      copy: true
+      feature_names_in_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id003
+        - false
+        - - units_sold_scale
+      mean_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          JzEIhGWoIEA=
+      n_features_in_: 1
+      n_samples_seen_: !!python/object/apply:numpy._core.multiarray.scalar
+      - *id004
+      - !!binary |
+        rtECAAAAAAA=
+      scale_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          wk+MfD3/AkA=
+      var_: !!python/object/apply:numpy._core.multiarray._reconstruct
+        args:
+        - *id001
+        - !!python/tuple
+          - 0
+        - !!binary |
+          Yg==
+        state: !!python/tuple
+        - 1
+        - !!python/tuple
+          - 1
+        - *id002
+        - false
+        - !!binary |
+          WvUJETKOFkA=
+      with_mean: true
+      with_std: true
+  static_categoricals:
+  - sku_id
+  - warehouse_id
+  - category
+  - subcategory
+  - abc_class
+  - lifecycle_status
+  static_reals: null
+  target: units_sold
+  target_normalizer: &id007 !!python/object:pytorch_forecasting.data.encoders.GroupNormalizer
+    _groups:
+    - sku_id
+    - warehouse_id
+    _method_kwargs: {}
+    center: true
+    groups:
+    - sku_id
+    - warehouse_id
+    method: standard
+    method_kwargs: {}
+    missing_:
+      center: 41.61975860595703
+      scale: 7.981651306152344
+    norm_: !!python/object:pandas.core.frame.DataFrame
+      _flags:
+        allows_duplicate_labels: true
+      _metadata: []
+      _mgr: !!python/object/apply:pandas.core.internals.managers.BlockManager
+      - !!python/tuple
+        - !!python/object/apply:pandas._libs.internals._unpickle_block
+          - !!python/object/apply:numpy._core.multiarray._reconstruct
+            args:
+            - *id001
+            - !!python/tuple
+              - 0
+            - !!binary |
+              Yg==
+            state: !!python/tuple
+            - 1
+            - !!python/tuple
+              - 2
+              - 250
+            - !!python/object/apply:numpy.dtype
+              args:
+              - f4
+              - false
+              - true
+              state: !!python/tuple
+              - 3
+              - <
+              - null
+              - null
+              - null
+              - -1
+              - -1
+              - 0
+            - false
+            - !!binary |
+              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
+              QVdsx0A=
+          - !!python/object/apply:builtins.slice
+            - 0
+            - 2
+            - 1
+          - 2
+      - - !!python/object/apply:pandas.core.indexes.base._new_Index
+          - &id006 !!python/name:pandas.core.indexes.base.Index ''
+          - data: !!python/object/apply:numpy._core.multiarray._reconstruct
+              args:
+              - *id001
+              - !!python/tuple
+                - 0
+              - !!binary |
+                Yg==
+              state: !!python/tuple
+              - 1
+              - !!python/tuple
+                - 2
+              - *id003
+              - false
+              - - center
+                - scale
+            name: null
+        - !!python/object/apply:pandas.core.indexes.base._new_Index
+          - !!python/name:pandas.core.indexes.multi.MultiIndex ''
+          - codes:
+            - !!python/object/apply:numpy._core.multiarray._reconstruct
+              args:
+              - *id001
+              - !!python/tuple
+                - 0
+              - !!binary |
+                Yg==
+              state: !!python/tuple
+              - 1
+              - !!python/tuple
+                - 250
+              - &id005 !!python/object/apply:numpy.dtype
+                args:
+                - i1
+                - false
+                - true
+                state: !!python/tuple
+                - 3
+                - '|'
+                - null
+                - null
+                - null
+                - -1
+                - -1
+                - 0
+              - false
+              - !!binary |
+                AAAAAAABAQEBAQICAgICAwMDAwMEBAQEBAUFBQUFBgYGBgYHBwcHBwgICAgICQkJCQkKCgoKCgsL
+                CwsLDAwMDAwNDQ0NDQ4ODg4ODw8PDw8QEBAQEBEREREREhISEhITExMTExQUFBQUFRUVFRUWFhYW
+                FhcXFxcXGBgYGBgZGRkZGRoaGhoaGxsbGxscHBwcHB0dHR0dHh4eHh4fHx8fHyAgICAgISEhISEi
+                IiIiIiMjIyMjJCQkJCQlJSUlJSYmJiYmJycnJycoKCgoKCkpKSkpKioqKiorKysrKywsLCwsLS0t
+                LS0uLi4uLi8vLy8vMDAwMDAxMTExMQ==
+            - !!python/object/apply:numpy._core.multiarray._reconstruct
+              args:
+              - *id001
+              - !!python/tuple
+                - 0
+              - !!binary |
+                Yg==
+              state: !!python/tuple
+              - 1
+              - !!python/tuple
+                - 250
+              - *id005
+              - false
+              - !!binary |
+                AAECAwQAAQIDBAABAgMEAAECAwQAAQIDBAABAgMEAAECAwQAAQIDBAABAgMEAAECAwQAAQIDBAAB
+                AgMEAAECAwQAAQIDBAABAgMEAAECAwQAAQIDBAABAgMEAAECAwQAAQIDBAABAgMEAAECAwQAAQID
+                BAABAgMEAAECAwQAAQIDBAABAgMEAAECAwQAAQIDBAABAgMEAAECAwQAAQIDBAABAgMEAAECAwQA
+                AQIDBAABAgMEAAECAwQAAQIDBAABAgMEAAECAwQAAQIDBAABAgMEAAECAwQAAQIDBAABAgMEAAEC
+                AwQAAQIDBAABAgMEAAECAwQAAQIDBA==
+            levels:
+            - !!python/object/apply:pandas.core.indexes.base._new_Index
+              - *id006
+              - data: !!python/object/apply:numpy._core.multiarray._reconstruct
+                  args:
+                  - *id001
+                  - !!python/tuple
+                    - 0
+                  - !!binary |
+                    Yg==
+                  state: !!python/tuple
+                  - 1
+                  - !!python/tuple
+                    - 50
+                  - *id004
+                  - false
+                  - !!binary |
+                    AAAAAAAAAAABAAAAAAAAAAIAAAAAAAAAAwAAAAAAAAAEAAAAAAAAAAUAAAAAAAAABgAAAAAAAAAH
+                    AAAAAAAAAAgAAAAAAAAACQAAAAAAAAAKAAAAAAAAAAsAAAAAAAAADAAAAAAAAAANAAAAAAAAAA4A
+                    AAAAAAAADwAAAAAAAAAQAAAAAAAAABEAAAAAAAAAEgAAAAAAAAATAAAAAAAAABQAAAAAAAAAFQAA
+                    AAAAAAAWAAAAAAAAABcAAAAAAAAAGAAAAAAAAAAZAAAAAAAAABoAAAAAAAAAGwAAAAAAAAAcAAAA
+                    AAAAAB0AAAAAAAAAHgAAAAAAAAAfAAAAAAAAACAAAAAAAAAAIQAAAAAAAAAiAAAAAAAAACMAAAAA
+                    AAAAJAAAAAAAAAAlAAAAAAAAACYAAAAAAAAAJwAAAAAAAAAoAAAAAAAAACkAAAAAAAAAKgAAAAAA
+                    AAArAAAAAAAAACwAAAAAAAAALQAAAAAAAAAuAAAAAAAAAC8AAAAAAAAAMAAAAAAAAAAxAAAAAAAA
+                    AA==
+                name: sku_id
+            - !!python/object/apply:pandas.core.indexes.base._new_Index
+              - *id006
+              - data: !!python/object/apply:numpy._core.multiarray._reconstruct
+                  args:
+                  - *id001
+                  - !!python/tuple
+                    - 0
+                  - !!binary |
+                    Yg==
+                  state: !!python/tuple
+                  - 1
+                  - !!python/tuple
+                    - 5
+                  - *id004
+                  - false
+                  - !!binary |
+                    AAAAAAAAAAABAAAAAAAAAAIAAAAAAAAAAwAAAAAAAAAEAAAAAAAAAA==
+                name: warehouse_id
+            names:
+            - sku_id
+            - warehouse_id
+            sortorder: null
+      _typ: dataframe
+      attrs: {}
+    scale_by_group: false
+    transformation: softplus
+  time_idx: time_idx
+  time_varying_known_categoricals:
+  - day_of_week
+  - month
+  - is_weekend
+  - promotion_type
+  - holiday_name
+  time_varying_known_reals:
+  - time_idx
+  - promotion_flag
+  - promotion_discount_pct
+  - temperature_c
+  - precipitation_mm
+  - competitor_price
+  - competitor_price_index
+  - marketing_spend
+  - economic_index
+  time_varying_unknown_categoricals: null
+  time_varying_unknown_reals:
+  - units_sold
+  - selling_price
+  - lag_1
+  - lag_7
+  - lag_14
+  - lag_28
+  - rolling_mean_7
+  - rolling_mean_14
+  - rolling_mean_28
+  variable_groups: null
+  weight: null
+dropout: 0.15
+embedding_labels:
+  abc_class:
+    A: 0
+    B: 1
+    C: 2
+  category:
+    Apparel: 0
+    Electronics: 1
+    Grocery: 2
+    Home: 3
+    Personal Care: 4
+  day_of_week:
+    '0': 0
+    '1': 1
+    '2': 2
+    '3': 3
+    '4': 4
+    '5': 5
+    '6': 6
+  holiday_name:
+    Christmas: 0
+    Diwali: 1
+    Diwali Holiday: 2
+    Dussehra: 3
+    Holi: 4
+    Independence Day: 5
+    Janmashtami: 6
+    Makar Sankranti: 7
+    New Year: 8
+    None: 9
+    Republic Day: 10
+  is_weekend:
+    'False': 0
+    'True': 1
+  lifecycle_status:
+    Active: 0
+    Discontinued: 1
+    Seasonal: 2
+  month:
+    '1': 0
+    '10': 1
+    '11': 2
+    '12': 3
+    '2': 4
+    '3': 5
+    '4': 6
+    '5': 7
+    '6': 8
+    '7': 9
+    '8': 10
+    '9': 11
+  promotion_type:
+    BOGO: 0
+    Bundle: 1
+    Clearance: 2
+    Discount: 3
+    None: 4
+    Seasonal: 5
+  sku_id:
+    SKU001: 0
+    SKU002: 1
+    SKU003: 2
+    SKU004: 3
+    SKU005: 4
+    SKU006: 5
+    SKU007: 6
+    SKU008: 7
+    SKU009: 8
+    SKU010: 9
+    SKU011: 10
+    SKU012: 11
+    SKU013: 12
+    SKU014: 13
+    SKU015: 14
+    SKU016: 15
+    SKU017: 16
+    SKU018: 17
+    SKU019: 18
+    SKU020: 19
+    SKU021: 20
+    SKU022: 21
+    SKU023: 22
+    SKU024: 23
+    SKU025: 24
+    SKU026: 25
+    SKU027: 26
+    SKU028: 27
+    SKU029: 28
+    SKU030: 29
+    SKU031: 30
+    SKU032: 31
+    SKU033: 32
+    SKU034: 33
+    SKU035: 34
+    SKU036: 35
+    SKU037: 36
+    SKU038: 37
+    SKU039: 38
+    SKU040: 39
+    SKU041: 40
+    SKU042: 41
+    SKU043: 42
+    SKU044: 43
+    SKU045: 44
+    SKU046: 45
+    SKU047: 46
+    SKU048: 47
+    SKU049: 48
+    SKU050: 49
+  subcategory:
+    Accessories: 0
+    Audio: 1
+    Baby Care: 2
+    Bath Textiles: 3
+    Bedding: 4
+    Beverages: 5
+    Body Care: 6
+    Breakfast Foods: 7
+    Casualwear: 8
+    Chargers: 9
+    Cleaning Supplies: 10
+    Computer Accessories: 11
+    Condiments: 12
+    Cooking Oils: 13
+    Cookware: 14
+    Deodorants: 15
+    Dinnerware: 16
+    Furniture: 17
+    Hair Care: 18
+    Hand Care: 19
+    Kitchen Appliances: 20
+    Kitchenware: 21
+    Lighting: 22
+    Menswear: 23
+    Oral Care: 24
+    Power Accessories: 25
+    Pulses: 26
+    Skin Care: 27
+    Smart Lighting: 28
+    Sportswear: 29
+    Spreads: 30
+    Staples: 31
+    Storage: 32
+    Streaming Devices: 33
+    Sun Care: 34
+    Womenswear: 35
+  warehouse_id:
+    WH001: 0
+    WH002: 1
+    WH003: 2
+    WH004: 3
+    WH005: 4
+embedding_paddings: []
+embedding_sizes:
+  abc_class: !!python/tuple
+  - 3
+  - 3
+  category: !!python/tuple
+  - 5
+  - 4
+  day_of_week: !!python/tuple
+  - 7
+  - 5
+  holiday_name: !!python/tuple
+  - 11
+  - 6
+  is_weekend: !!python/tuple
+  - 2
+  - 1
+  lifecycle_status: !!python/tuple
+  - 3
+  - 3
+  month: !!python/tuple
+  - 12
+  - 6
+  promotion_type: !!python/tuple
+  - 6
+  - 4
+  sku_id: !!python/tuple
+  - 50
+  - 14
+  subcategory: !!python/tuple
+  - 36
+  - 12
+  warehouse_id: !!python/tuple
+  - 5
+  - 4
+hidden_continuous_size: 32
+hidden_continuous_sizes: {}
+hidden_size: 64
+learning_rate: 0.001
+log_gradient_flow: false
+log_interval: -1
+log_val_interval: null
+lstm_layers: 1
+mask_bias: -1000000000.0
+max_encoder_length: 60
+monotone_constraints: {}
+optimizer: adam
+optimizer_params: null
+output_size: 3
+output_transformer: *id007
+reduce_on_plateau_min_lr: 1.0e-05
+reduce_on_plateau_patience: 4
+reduce_on_plateau_reduction: 2.0
+share_single_variable_networks: false
+static_categoricals:
+- sku_id
+- warehouse_id
+- category
+- subcategory
+- abc_class
+- lifecycle_status
+static_reals:
+- encoder_length
+- units_sold_center
+- units_sold_scale
+time_varying_categoricals_decoder:
+- day_of_week
+- month
+- is_weekend
+- promotion_type
+- holiday_name
+time_varying_categoricals_encoder:
+- day_of_week
+- month
+- is_weekend
+- promotion_type
+- holiday_name
+time_varying_reals_decoder:
+- time_idx
+- promotion_flag
+- promotion_discount_pct
+- temperature_c
+- precipitation_mm
+- competitor_price
+- competitor_price_index
+- marketing_spend
+- economic_index
+- relative_time_idx
+time_varying_reals_encoder:
+- time_idx
+- promotion_flag
+- promotion_discount_pct
+- temperature_c
+- precipitation_mm
+- competitor_price
+- competitor_price_index
+- marketing_spend
+- economic_index
+- relative_time_idx
+- units_sold
+- selling_price
+- lag_1
+- lag_7
+- lag_14
+- lag_28
+- rolling_mean_7
+- rolling_mean_14
+- rolling_mean_28
+weight_decay: 0.0
+x_categoricals:
+- sku_id
+- warehouse_id
+- category
+- subcategory
+- abc_class
+- lifecycle_status
+- day_of_week
+- month
+- is_weekend
+- promotion_type
+- holiday_name
+x_reals:
+- encoder_length
+- units_sold_center
+- units_sold_scale
+- time_idx
+- promotion_flag
+- promotion_discount_pct
+- temperature_c
+- precipitation_mm
+- competitor_price
+- competitor_price_index
+- marketing_spend
+- economic_index
+- relative_time_idx
+- units_sold
+- selling_price
+- lag_1
+- lag_7
+- lag_14
+- lag_28
+- rolling_mean_7
+- rolling_mean_14
+- rolling_mean_28
